@@ -22,7 +22,7 @@ public class AboutActivity extends AppCompatActivity {
 
             Intent intent = new Intent(
                     Intent.ACTION_VIEW,
-                    Uri.parse("https://github.com/2024757643/ZakatGoldCalculator")
+                    Uri.parse("https://github.com/2024757643/ZakatGoldCalculatorApp")
             );
 
             startActivity(intent);
